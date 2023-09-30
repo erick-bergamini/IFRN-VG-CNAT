@@ -115,7 +115,7 @@ null,
 {"id":113,"expanded":false,"name":"Casa do aluno floor","order":117,"parentId":112,"scrollX":728,"scrollY":409.77777777777777},
 {"id":114,"expanded":false,"name":"Bloco B","order":118,"parentId":0,"scrollX":819,"scrollY":461},
 {"id":115,"expanded":false,"name":"Corredor-1","order":119,"parentId":114,"scrollX":819,"scrollY":461},
-{"id":116,"expanded":false,"name":"Bloco C","order":121,"parentId":0,"scrollX":819,"scrollY":461},
+{"id":116,"expanded":true,"name":"Bloco C","order":121,"parentId":0,"scrollX":722.6666666666666,"scrollY":422},
 {"id":117,"expanded":false,"name":"Corredor-1","order":122,"parentId":116,"scrollX":728,"scrollY":409.77777777777777},
 {"id":118,"expanded":false,"name":"Corredor-2","order":123,"parentId":116,"scrollX":1228.5,"scrollY":691.5},
 {"id":119,"expanded":false,"name":"Sala de coordenação","order":104,"parentId":109,"scrollX":819,"scrollY":461},
@@ -136,5 +136,5 @@ null,
 {"id":134,"expanded":false,"name":"Primeiro andar","order":134,"parentId":127,"scrollX":1228.5,"scrollY":691.5},
 {"id":135,"expanded":false,"name":"Primeiro andar","order":130,"parentId":131,"scrollX":1216.5,"scrollY":748.5},
 {"id":136,"expanded":false,"name":"Primeiro andar","order":132,"parentId":132,"scrollX":1228.5,"scrollY":691.5},
-{"id":137,"expanded":false,"name":"Primeiro andar","order":128,"parentId":130,"scrollX":1216.5,"scrollY":718.5}
+{"id":137,"expanded":false,"name":"Primeiro andar","order":128,"parentId":130,"scrollX":712,"scrollY":502}
 ]
