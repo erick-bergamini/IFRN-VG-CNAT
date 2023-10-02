@@ -128,7 +128,7 @@ null,
 {"id":126,"expanded":false,"name":"Parte Interna","order":105,"parentId":107,"scrollX":1092,"scrollY":609.3333333333334},
 {"id":127,"expanded":true,"name":"Diatinf","order":133,"parentId":129,"scrollX":728,"scrollY":409.77777777777777},
 {"id":128,"expanded":true,"name":"Rosquinhas 2","order":137,"parentId":133,"scrollX":720.8888888888889,"scrollY":409.77777777777777},
-{"id":129,"expanded":true,"name":"Diretorias","order":126,"parentId":0,"scrollX":1573,"scrollY":1547},
+{"id":129,"expanded":true,"name":"Diretorias","order":126,"parentId":0,"scrollX":895.1111111111111,"scrollY":1997.3333333333333},
 {"id":130,"expanded":true,"name":"Diacin","order":127,"parentId":129,"scrollX":819,"scrollY":461},
 {"id":131,"expanded":true,"name":"Diacon","order":129,"parentId":129,"scrollX":819,"scrollY":461},
 {"id":132,"expanded":true,"name":"Diaren","order":131,"parentId":129,"scrollX":819,"scrollY":461},
@@ -137,5 +137,5 @@ null,
 {"id":135,"expanded":false,"name":"Primeiro andar","order":130,"parentId":131,"scrollX":811,"scrollY":979},
 {"id":136,"expanded":false,"name":"Primeiro andar","order":132,"parentId":132,"scrollX":811,"scrollY":979},
 {"id":137,"expanded":false,"name":"Primeiro andar","order":128,"parentId":130,"scrollX":811,"scrollY":979},
-{"id":138,"expanded":false,"name":"Corredor-diretorias","order":138,"parentId":133,"scrollX":720.8888888888889,"scrollY":461.3333333333333}
+{"id":138,"expanded":false,"name":"Corredor-diretorias","order":138,"parentId":133,"scrollX":720.8888888888889,"scrollY":409.77777777777777}
 ]
