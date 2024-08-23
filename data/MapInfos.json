@@ -132,7 +132,7 @@ null,
 {"id":130,"expanded":false,"name":"Diacin","order":127,"parentId":129,"scrollX":819,"scrollY":458},
 {"id":131,"expanded":false,"name":"Diacon","order":130,"parentId":129,"scrollX":819,"scrollY":457},
 {"id":132,"expanded":false,"name":"Diaren","order":132,"parentId":129,"scrollX":819,"scrollY":458},
-{"id":133,"expanded":true,"name":"Roscas","order":137,"parentId":0,"scrollX":655.2,"scrollY":366.4},
+{"id":133,"expanded":true,"name":"Roscas","order":137,"parentId":0,"scrollX":847.2,"scrollY":470.4},
 {"id":134,"expanded":false,"name":"Primeiro andar","order":136,"parentId":127,"scrollX":648.8,"scrollY":499.2},
 {"id":135,"expanded":false,"name":"Primeiro andar","order":131,"parentId":131,"scrollX":1081.3333333333333,"scrollY":825.3333333333334},
 {"id":136,"expanded":false,"name":"Primeiro andar","order":133,"parentId":132,"scrollX":1081.3333333333333,"scrollY":825.3333333333334},
@@ -145,5 +145,5 @@ null,
 {"id":143,"expanded":false,"name":"Batalha Drones","order":143,"parentId":133,"scrollX":655.2,"scrollY":366.4},
 {"id":144,"expanded":true,"name":"Testes","order":144,"parentId":0,"scrollX":655.2,"scrollY":366.4},
 {"id":145,"expanded":false,"name":"Corrida","order":145,"parentId":144,"scrollX":832,"scrollY":640},
-{"id":146,"expanded":false,"name":"MAP146","order":146,"parentId":144,"scrollX":1092,"scrollY":598.6666666666666}
+{"id":146,"expanded":false,"name":"MAP146","order":146,"parentId":144,"scrollX":847.2,"scrollY":464}
 ]
