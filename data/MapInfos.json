@@ -151,6 +151,7 @@ null,
 {"id":149,"expanded":true,"name":"Mina","order":149,"parentId":144,"scrollX":974,"scrollY":624},
 {"id":150,"expanded":true,"name":"Corrida","order":150,"parentId":144,"scrollX":1073,"scrollY":449},
 {"id":151,"expanded":true,"name":"Redes","order":151,"parentId":144,"scrollX":1073,"scrollY":601},
-{"id":152,"expanded":false,"name":"testeAmong","order":152,"parentId":144,"scrollX":832,"scrollY":640},
-{"id":153,"expanded":false,"name":"testeamong2","order":153,"parentId":144,"scrollX":832,"scrollY":640}
+{"id":152,"expanded":false,"name":"testeAmong","order":152,"parentId":144,"scrollX":819,"scrollY":457},
+{"id":153,"expanded":true,"name":"testeamong2","order":153,"parentId":144,"scrollX":832,"scrollY":640},
+{"id":154,"expanded":false,"name":"testeAmong3","order":154,"parentId":144,"scrollX":0,"scrollY":0}
 ]
