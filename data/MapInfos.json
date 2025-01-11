@@ -85,7 +85,7 @@ null,
 {"id":83,"expanded":true,"name":"Cemiterio-TBR","order":52,"parentId":36,"scrollX":811,"scrollY":461},
 {"id":84,"expanded":false,"name":"Mapa Teste","order":84,"parentId":30,"scrollX":819,"scrollY":457},
 {"id":85,"expanded":false,"name":"DEAD","order":85,"parentId":0,"scrollX":1139,"scrollY":457},
-{"id":86,"expanded":true,"name":"Entrada","order":89,"parentId":0,"scrollX":1989,"scrollY":449},
+{"id":86,"expanded":true,"name":"Entrada","order":89,"parentId":0,"scrollX":1131,"scrollY":449},
 {"id":87,"expanded":false,"name":"DEAD - 1º andar","order":86,"parentId":85,"scrollX":1623,"scrollY":687},
 {"id":88,"expanded":false,"name":"DEAD - 2º andar","order":87,"parentId":85,"scrollX":1349,"scrollY":687},
 {"id":89,"expanded":false,"name":"Entrada - Dentro","order":90,"parentId":86,"scrollX":1131,"scrollY":457},
@@ -155,5 +155,5 @@ null,
 {"id":153,"expanded":true,"name":"testeamong2","order":153,"parentId":144,"scrollX":1139,"scrollY":457},
 {"id":154,"expanded":false,"name":"mapaPSD","order":155,"parentId":144,"scrollX":1139,"scrollY":457},
 {"id":155,"expanded":true,"name":"testeamong3","order":154,"parentId":144,"scrollX":1139,"scrollY":457},
-{"id":156,"expanded":false,"name":"NIT","order":140,"parentId":129,"scrollX":884.7272727272727,"scrollY":2533.090909090909}
+{"id":156,"expanded":false,"name":"NIT","order":140,"parentId":129,"scrollX":1131,"scrollY":2533}
 ]
